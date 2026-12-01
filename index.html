@@ -1002,7 +1002,7 @@ async function applyBulkBoard(){
    if(oneNinth){if(p.boardSize!=='one-ninth')p.boardSizeBeforeOneNinth=p.boardSize||currentBoardSize();p.boardSize='one-ninth'}
    else if(p.boardSize==='one-ninth')p.boardSize=p.boardSizeBeforeOneNinth||size||currentBoardSize();
   }
-  if(!oneNinth&&size&&(!bulkOneNinthTouched||p.boardSize!=='one-ninth'))p.boardSize=size;
+  if(!bulkOneNinthTouched&&size&&p.boardSize!=='one-ninth')p.boardSize=size;
   let f={...p.boardFields};for(let k of BOARD_FIELDS){let el=document.getElementById('bulk_'+k);if(!el.indeterminate)f[k]=el.checked}p.boardFields=f}
  try{await new Promise((resolve,reject)=>{let tx=db.transaction('photos','readwrite');tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error||new Error('保存が中断されました'));for(let p of ps)tx.objectStore('photos').put(p)});clearReadyDownload();await renderLedgerOrder();bulkFeedback.textContent='✓ '+ps.length+'枚に適用済み。次の出力にこの設定を使用します。'}catch(err){bulkFeedback.textContent='⚠️ 一括適用に失敗しました：'+err.message}
 }
