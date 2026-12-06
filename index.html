@@ -953,7 +953,7 @@ function renderLedgerThreePreview(photos,limit){
   for(let offset=0;offset<sheet.slots.length;offset+=3){
    const row=sheet.slots.slice(offset,offset+3);
    if(!row.some(v=>v&&v.index<limit))continue;
-   html+='<div class="ledgerPage"><div class="ledgerPageHeading">'+e(sheet.building||'棟未設定')+(sheet.part>1?'（続き'+sheet.part+'）':'')+' ／ '+(Math.floor(offset/3)+1)+'ページ目</div><div class="ledgerPageCells">';
+   html+='<div class="ledgerPage"><div class="ledgerPageHeading">'+e(sheet.building||'棟未設定')+(sheet.part>1?'（続き'+sheet.part+'）':'')+' ／ '+((sheet.part-1)*20+Math.floor(offset/3)+1)+'ページ目</div><div class="ledgerPageCells">';
    for(let j=0;j<3;j++){
     const slot=row[j],no=sheet.firstNo+offset+j;
     if(slot&&slot.index<limit){
