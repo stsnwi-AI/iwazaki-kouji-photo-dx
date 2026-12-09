@@ -1719,6 +1719,8 @@ async function exportEditProject(){
    const blob=await zip.generateAsync({type:'blob',streamFiles:true,compression:'STORE'},m=>{
     if(Math.round(m.percent)%20===0)projectStatus('編集ZIP '+(part+1)+' / '+groups.length+'：'+Math.round(m.percent)+'%');
    });
+   // Release only temporary IndexedDB clones after their ZIP part is finalized.
+   items.forEach(p=>{delete p.data});
    const url=URL.createObjectURL(blob);newUrls.push(url);
    const filename=base+(groups.length>1?'_part'+String(part+1).padStart(3,'0')+'of'+String(groups.length).padStart(3,'0'):'')+'.zip';
    const a=document.createElement('a');a.className='big';a.href=url;a.download=filename;a.style.cssText='display:block;text-align:center;background:#075b9d;color:white;padding:16px;border-radius:10px;text-decoration:none;margin:8px 0';
