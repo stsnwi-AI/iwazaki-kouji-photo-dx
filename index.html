@@ -1,4 +1,4 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123b5d"><link rel="manifest" href="manifest.json?v=4123prod1"><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png"><title>岩﨑電気工事｜工事写真DX V3.10.123</title><style>*{box-sizing:border-box}body{margin:0;background:#f3f5f7;color:#18232c;font-family:Arial,'Noto Sans JP',sans-serif}header{background:#123b5d;color:#fff;padding:16px;position:sticky;top:0;z-index:5}main{max-width:760px;margin:auto;padding:14px 14px 90px}.card{background:#fff;border-radius:14px;padding:16px;margin-bottom:12px;box-shadow:0 1px 5px #0001}h2{font-size:17px;margin:0 0 12px}.muted,.small{font-size:13px;color:#68757d}button{border:0;border-radius:10px;padding:12px 14px;font-size:15px;font-weight:bold;background:#123b5d;color:#fff}button.secondary{background:#dce9f4;color:#123b5d;border:2px solid #779ab5}button:active,button.pressed{background:#1679ba!important;color:#fff!important;transform:scale(.97);box-shadow:inset 0 2px 5px #0004}button:disabled{opacity:.52;cursor:wait}button{touch-action:manipulation;transition:background-color .08s,transform .08s} .orderBtns button{min-width:40px;min-height:42px}
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123b5d"><link rel="manifest" href="manifest.json?v=4125prod1"><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png"><title>岩﨑電気工事｜工事写真DX V3.10.125</title><style>*{box-sizing:border-box}body{margin:0;background:#f3f5f7;color:#18232c;font-family:Arial,'Noto Sans JP',sans-serif}header{background:#123b5d;color:#fff;padding:16px;position:sticky;top:0;z-index:5}main{max-width:760px;margin:auto;padding:14px 14px 90px}.card{background:#fff;border-radius:14px;padding:16px;margin-bottom:12px;box-shadow:0 1px 5px #0001}h2{font-size:17px;margin:0 0 12px}.muted,.small{font-size:13px;color:#68757d}button{border:0;border-radius:10px;padding:12px 14px;font-size:15px;font-weight:bold;background:#123b5d;color:#fff}button.secondary{background:#dce9f4;color:#123b5d;border:2px solid #779ab5}button:active,button.pressed{background:#1679ba!important;color:#fff!important;transform:scale(.97);box-shadow:inset 0 2px 5px #0004}button:disabled{opacity:.52;cursor:wait}button{touch-action:manipulation;transition:background-color .08s,transform .08s} .orderBtns button{min-width:40px;min-height:42px}
 .orderBtns .photoActionBtn{min-width:64px;min-height:46px;position:relative;border:2px solid transparent;transition:transform .1s,background-color .1s,box-shadow .1s}
 .orderBtns .photoActionBtn:focus-visible{outline:3px solid #e6aa1e;outline-offset:2px}
 .orderBtns .photoActionBtn:active,.orderBtns .photoActionBtn.photoActionPending{transform:scale(.94);color:#fff!important;box-shadow:0 0 0 3px #ffce5c,inset 0 3px 6px #0005}
@@ -303,7 +303,7 @@ body:has(#repeatCaptureButton:not(.hidden)) #job{padding-bottom:172px}
 #zipMeter strong{font-size:22px;color:#9bf5da}#zipMeter time{float:right;margin-top:5px}
 #zipMeter progress{display:block;width:100%;height:12px;accent-color:#28cda2;margin:4px 0}
 </style></head><body>
-<header><b>岩﨑電気工事｜工事写真DX V3.10.123</b><br><small>現場・場所・作業・施工段階を写真に自動紐付け</small></header><main>
+<header><b>岩﨑電気工事｜工事写真DX V3.10.125</b><br><small>現場・場所・作業・施工段階を写真に自動紐付け</small></header><main>
 <section id="home" class="smartHome">
 <div class="smartHero"><div class="smartHeroEyebrow">CONSTRUCTION PHOTO MANAGEMENT</div><h1>工事写真DX</h1><p>新しい現場を登録するか、一覧から選んでください。</p><div class="smartHeroActions"><button type="button" class="smartPrimaryAction" onclick="show('new')">＋ 新しい現場を登録</button></div></div>
 <div class="smartHomeStats"><div class="smartStatCard"><span>登録現場</span><strong id="homeJobCount">—</strong><small>件</small></div><div class="smartStatCard"><span>本日の撮影</span><div id="today" aria-live="polite">集計中…</div></div></div>
@@ -315,7 +315,7 @@ body:has(#repeatCaptureButton:not(.hidden)) #job{padding-bottom:172px}
 <section id="job" class="hidden"><div class="card"><button class="secondary" onclick="home()">← 現場一覧</button><h2 id="jt"></h2><div id="ji" class="muted"></div><div class="smartJobQuickActions" aria-label="この現場の操作"><button type="button" class="smartJobQuickPrimary" onclick="document.getElementById('locCard').scrollIntoView({behavior:'smooth'})"><span aria-hidden="true">📍</span><span>② 場所を選ぶ</span></button><button type="button" onclick="document.getElementById('ledgerOrderCard').scrollIntoView({behavior:'smooth'})"><span aria-hidden="true">▤</span><span>写真台帳を見る</span></button><button type="button" onclick="editJobInfo()"><span aria-hidden="true">✎</span><span>現場情報を編集</span></button></div><div class="notice"><b>撮影の流れ</b><br><span id="jobStepGuide">①現場 → ②場所 → ③作業 → ④施工段階・撮影 → ⑤台帳並び替え</span></div></div>
 <div id="locCard" class="card"><h2>② 場所を選択</h2><p class="muted">棟・階数・部屋名・場所のうち、1項目から登録できます。</p><label for="locationSearch">🔎 場所を検索</label><input id="locationSearch" type="search" placeholder="棟・階・部屋・区画で検索" oninput="renderLocations()" autocomplete="off"><div id="locationSearchCount" class="small" role="status"></div><div id="locations" class="locationTree"></div><button id="editSelectedLocationBtn" class="big secondary" onclick="editSelectedLocation()" disabled>✏️ 選択中の場所を編集</button><button id="deleteSelectedLocationBtn" class="big danger" onclick="deleteSelectedLocation()" disabled>🗑 選択中の場所を削除</button><p id="locationDraftHint" class="muted" role="status" aria-live="polite">一覧で棟・階・部屋を選ぶと下の欄に転記されます。「場所を追加」で登録します。</p><div class="row"><input id="nb" placeholder="棟（例：A棟）"><input id="nf" placeholder="階数（例：8階）"><input id="nr" placeholder="部屋名（例：301会議室）"><input id="np" placeholder="場所・区画（例：南側壁面）"><button onclick="addLocation()">場所を追加</button></div><div id="locHint" class="muted"></div><div id="locationEditBox" class="locationEditBox hidden"><h3>✏️ 登録済みの場所を編集</h3><p class="muted">この場所に紐づく撮影済み写真と、今後撮る写真に反映します。現場名は変更しません。</p><input type="hidden" id="locationEditId"><label>棟</label><input id="leBuilding"><label>階数</label><input id="leFloor"><label>部屋名</label><input id="leRoom"><label>場所・区画</label><input id="lePlace"><div class="row"><button onclick="saveLocationEdit()">変更を保存</button><button class="secondary" onclick="cancelLocationEdit()">キャンセル</button></div></div><div id="locationEditFeedback" class="ok hidden" role="status"></div><button id="locationNextStepBtn" class="big locationNextStep smartNextTask" disabled type="button" onclick="goTask()"><span class="smartNextTaskIcon" aria-hidden="true">🔧</span><span>③ 作業の選択へ進む <span aria-hidden="true">→</span></span></button></div>
 <div id="taskCard" class="card hidden"><h2 id="taskStepHeading">③ 作業を選択</h2><div id="selectedPlace" class="ok"></div><div id="standardTaskControls"><div id="tasks" class="grid"></div><div class="row"><input id="nt" placeholder="作業を追加"><button onclick="addTask()">作業を追加</button></div></div><div id="publicTaskControls" class="hidden"><div id="publicJsHost"></div><button class="big" onclick="openPublicCapture()">④ 撮影へ進む</button></div></div>
-<div id="capture" class="card smartCapture hidden"><div class="smartCaptureHeading"><span class="smartCaptureEyebrow">PHOTO CAPTURE</span><h2 id="captureStepHeading">④ 施工段階・撮影</h2></div><div id="phaseWrap"><label>施工段階</label><select id="phase"><option>施工前</option><option>施工中</option><option>施工後</option></select></div><div id="summary" class="notice smartCaptureSummary"></div><label for="captureBlackboardMode" class="hidden">黒板の種類</label><select id="captureBlackboardMode" class="hidden" onchange="updateJSPhotoFields()"><option value="standard">一般・雑工事用（従来の黒板）</option><option value="simple-green">シンプル緑黒板（写真見本型）</option><option value="js-building-electrical">公共工事用（JS建築電気設備／試験版）</option></select><div id="captureBoardTypeNote" class="muted"></div><div id="captureJsFields" class="card hidden" style="border:2px solid #8db3cd;background:#f1f8ff"><h3>JS建築電気設備｜写真管理情報（試験機能）</h3><p class="muted">写真分類・工種等を保存します。現時点では電子納品形式の出力や信憑性確認には対応していません。</p><label>写真区分</label><select id="captureJsCategory" onchange="updateJSClassFields('capture')"><option value="">選択してください</option><option value="着手前及び完成写真">着手前及び完成写真</option><option value="施工状況写真">施工状況写真</option><option value="安全管理写真">安全管理写真</option><option value="使用材料写真">使用材料写真</option><option value="品質管理写真">品質管理写真</option><option value="出来形管理写真">出来形管理写真</option><option value="災害写真">災害写真</option><option value="事故写真">事故写真</option><option value="その他">その他</option></select><div id="captureJsRuleNote" class="muted" role="status" aria-live="polite">写真区分を選択すると必要な入力欄が表示されます。</div><label>工種（契約図書の分類に合わせて入力）</label><input id="captureJsWork" placeholder="例：電灯設備工事"><label>種別（施工場所等）</label><input id="captureJsType" placeholder="例：管理棟1階"><label>細別（撮影対象等）</label><input id="captureJsDetail" placeholder="例：天井内配管"><label>規格・寸法・測定値（補足記録）</label><input id="captureJsSpec" placeholder="例：PF管22・支持間隔"><label style="display:flex;align-items:center;gap:8px"><input id="captureJsConcealed" type="checkbox" style="width:22px;height:22px">隠ぺい前の撮影</label></div><label>備考</label><input id="comment"><label style="display:flex;align-items:center;gap:9px;margin:9px 0"><input style="width:22px;height:22px" type="checkbox" id="captureBoardComment">備考を黒板に表示</label><div class="card smartCaptureBoard" style="background:#f7fafc;margin-top:12px"><h2>🪧 電子小黒板</h2><div class="muted">元写真はそのまま保存。ZIP出力時に最新の現場名・施工者で黒板（4:3）を作成します。</div><div class="row"><select id="boardPos"><option value="left">左下</option><option value="right">右下</option><option value="top-left">左上</option><option value="top-right">右上</option></select><select id="boardSize" onchange="setBoardSize(this.value)"><option value="small">小</option><option value="medium" selected>中</option></select></div><div class="muted">ZIPには「01_黒板あり」「02_黒板なし」の両方が入ります。JSモードでは保存した写真管理情報をJS試験用黒板に表示します（信憑性確認・電子納品には未対応）。</div></div><input id="cam" type="file" accept="image/*" capture="environment" class="hidden" onchange="photo(event)"><button id="repeatCaptureButton" type="button" class="big smartCaptureButton hidden" onclick="startCapturePhoto()" aria-label="撮影する">📷 撮影する</button><input id="photoImportInput" type="file" accept="image/*" class="hidden" onchange="photo(event)"><button type="button" class="big secondary" onclick="if(!photoSaveBusy)photoImportInput.click()">端末内の写真を選んで登録</button><div id="saved" class="ok hidden" role="status" aria-live="polite"></div>
+<div id="capture" class="card smartCapture hidden"><div class="smartCaptureHeading"><span class="smartCaptureEyebrow">PHOTO CAPTURE</span><h2 id="captureStepHeading">④ 施工段階・撮影</h2></div><div id="phaseWrap"><label>施工段階</label><select id="phase"><option>施工前</option><option>施工中</option><option>施工後</option></select></div><div id="summary" class="notice smartCaptureSummary"></div><label for="captureBlackboardMode" class="hidden">黒板の種類</label><select id="captureBlackboardMode" class="hidden" onchange="updateJSPhotoFields()"><option value="standard">一般・雑工事用（従来の黒板）</option><option value="simple-green">シンプル緑黒板（写真見本型）</option><option value="js-building-electrical">公共工事用（JS建築電気設備／試験版）</option></select><div id="captureBoardTypeNote" class="muted"></div><div id="captureJsFields" class="card hidden" style="border:2px solid #8db3cd;background:#f1f8ff"><h3>JS建築電気設備｜写真管理情報（試験機能）</h3><p class="muted">写真分類・工種等を保存します。現時点では電子納品形式の出力や信憑性確認には対応していません。</p><label>写真区分</label><select id="captureJsCategory" onchange="updateJSClassFields('capture')"><option value="">選択してください</option><option value="着手前及び完成写真">着手前及び完成写真</option><option value="施工状況写真">施工状況写真</option><option value="安全管理写真">安全管理写真</option><option value="使用材料写真">使用材料写真</option><option value="品質管理写真">品質管理写真</option><option value="出来形管理写真">出来形管理写真</option><option value="災害写真">災害写真</option><option value="事故写真">事故写真</option><option value="その他">その他</option></select><div id="captureJsRuleNote" class="muted" role="status" aria-live="polite">写真区分を選択すると必要な入力欄が表示されます。</div><label>工種（契約図書の分類に合わせて入力）</label><input id="captureJsWork" placeholder="例：電灯設備工事"><label>種別（施工場所等）</label><input id="captureJsType" placeholder="例：管理棟1階"><label>細別（撮影対象等）</label><input id="captureJsDetail" placeholder="例：天井内配管"><label>規格・寸法・測定値（補足記録）</label><input id="captureJsSpec" placeholder="例：PF管22・支持間隔"><label style="display:flex;align-items:center;gap:8px"><input id="captureJsConcealed" type="checkbox" style="width:22px;height:22px">隠ぺい前の撮影</label></div><label>備考</label><input id="comment"><label style="display:flex;align-items:center;gap:9px;margin:9px 0"><input style="width:22px;height:22px" type="checkbox" id="captureBoardComment">備考を黒板に表示</label><div class="card smartCaptureBoard" style="background:#f7fafc;margin-top:12px"><h2>🪧 電子小黒板</h2><div class="muted">元写真はそのまま保存。ZIP出力時に最新の現場名・施工者で黒板（4:3）を作成します。</div><div class="row"><select id="boardPos"><option value="left">左下</option><option value="right">右下</option><option value="top-left">左上</option><option value="top-right">右上</option></select><select id="boardSize" onchange="setBoardSize(this.value)"><option value="small">小</option><option value="medium" selected>中</option></select></div><div class="muted">ZIPには「01_黒板あり」「02_黒板なし」の両方が入ります。JSモードでは保存した写真管理情報をJS試験用黒板に表示します（信憑性確認・電子納品には未対応）。</div></div><div style="font-size:14px;padding:8px">標準圧縮｜長辺最大1920px・JPEG品質85％<br>アプリには圧縮版を保存します。撮影情報（Exif）は再変換時に失われます。</div><input id="cam" type="file" accept="image/*" capture="environment" class="hidden" onchange="photo(event)"><button id="repeatCaptureButton" type="button" class="big smartCaptureButton hidden" onclick="startCapturePhoto()" aria-label="撮影する">📷 撮影する</button><input id="photoImportInput" type="file" accept="image/*" class="hidden" onchange="photo(event)"><button type="button" class="big secondary" onclick="if(!photoSaveBusy)photoImportInput.click()">端末内の写真を選んで登録</button><div id="saved" class="ok hidden" role="status" aria-live="polite"></div>
 <div id="recentCaptureCheck" class="card hidden" aria-live="polite" style="border:2px solid #91c8a6;background:#f4fcf6;padding:12px;margin:12px 0">
  <b id="recentCaptureHeadline">直近の撮影を確認しています…</b>
  <div id="recentCaptureDetails" class="small" style="margin:8px 0;line-height:1.6"></div>
@@ -337,8 +337,14 @@ body:has(#repeatCaptureButton:not(.hidden)) #job{padding-bottom:172px}
 <div id="ledgerPhotoSearchStatus"></div></div>
 <div id="ledgerPhotoSelectionStatus" class="small" role="status"></div>
 <p class="muted" id="bulkReorderHelp">PCはドラッグ、スマホは長押しして移動。複数枚は「選択」にチェックし、未選択の写真へドラッグします。</p>
-<div class="row"><button id="selectedZipExportBtn" type="button" class="secondary" onclick="exportSelectedPhotosZip()" disabled>📦 選択した写真だけZIP出力</button><button id="bulkDeletePhotosBtn" type="button" class="danger" onclick="bulkDeleteSelectedPhotos()">選択写真を一括削除</button></div>
-<div id="bulkPhotoOperationStatus" class="small" role="status" aria-live="polite"></div></div>
+<div class="row"><button id="selectedZipExportBtn" type="button" class="secondary" onclick="exportSelectedPhotosZip()" disabled>📦 選択した写真だけZIP出力</button><button type="button" id="compactZip" onclick="exportSelectedPhotosZip(true)" disabled>選択写真を圧縮ZIP出力</button><button id="bulkDeletePhotosBtn" type="button" class="danger" onclick="bulkDeleteSelectedPhotos()">選択写真を一括削除</button></div>
+<details style="padding:12px;border:1px solid #9cbccc;border-radius:10px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold">保存済み写真の容量を減らす</summary>
+<p>① 現場全体の編集ZIPを作成し、全ファイルを端末に保存してください。</p>
+<button type="button" class="secondary" onclick="exportEditProject()">編集ZIPを作成</button>
+<p>② 圧縮したい写真にチェックを入れ、保存した編集ZIPを選んでください。分割時は全て同時に選択します。</p>
+<input id="reduceFiles" type="file" hidden multiple accept=".zip" onchange="reduceStoredPhotos(this)">
+<button type="button" disabled id="reduceBtn" onclick="document.getElementById('reduceFiles').click()">編集ZIPを照合して一括圧縮</button>
+<p>確認後にアプリ内の原画像を置き換えます。撮影情報（Exif）は失われます。原本が必要な場合は圧縮ZIP出力をご利用ください。</p></details><div id="bulkPhotoOperationStatus" class="small" role="status" aria-live="polite"></div></div>
 <div class="card smartDataSafety" id="dataSafetyCard"><h2>🛡️ 保存容量・バックアップ確認</h2><p class="muted">写真はこの端末のブラウザ内に保存されています。容量はブラウザ全体の概算です。ZIPを作成しただけではバックアップ完了になりません。</p><div id="storageHealth" class="notice" role="status">保存容量を確認中…</div><div id="backupHealth" class="notice" role="status" style="margin-top:10px">バックアップ状態を確認中…</div><button class="big secondary" onclick="refreshDataSafety(true)">↻ 保存・バックアップ状態を更新</button><p class="muted">「ZIPを保存する」を押すとダウンロード開始を自動記録します。端末への保存完了・ZIPの実在はブラウザから確認できません。保存先のファイルも確認してください。</p></div><div class="card smartProjectTransfer" id="projectTransferCard"><h2>💻 スマホ ⇄ パソコン 編集プロジェクト共有</h2><p class="muted">写真の元画像・現場・場所・作業・黒板・写真順をまとめてZIP保存します。PCでも同じ工事写真DXを開いて編集を再開できます。提出用写真ZIPとは別のファイルです。</p><button class="big secondary" id="projectExportBtn" onclick="exportEditProject()">📤 この現場の編集プロジェクトZIPを書き出す</button><input id="projectImportFile" class="hidden" type="file" accept=".zip,application/zip" multiple onchange="importEditProject(event)"><div id="projectTransferStatus" class="small" role="status" aria-live="polite"></div><div id="projectDownloadBox" class="card hidden" style="border:2px solid #1371a8;background:#eaf5ff"><b>📥 編集プロジェクトZIPの準備完了</b><div id="projectDownloadParts"></div><button type="button" class="big" id="projectDownloadAllBtn" onclick="downloadProjectPartsSequentially()" style="display:block;width:100%;background:#075b9d;color:white">📥 ZIPを順番にまとめて保存</button><p id="projectDownloadProgress" class="small" role="status" aria-live="polite"></p><a id="projectDownloadLink" class="big" style="display:block;text-align:center;background:#075b9d;color:white;padding:16px;border-radius:10px;text-decoration:none;font-weight:bold" download>ZIPを保存する</a></div><p class="muted">読み込み時は、別現場として追加するか、同じ現場を置き換えるか確認します。置き換え前には元の端末でバックアップZIPを保存してください。</p></div><div class="card smartProjectTransfer" id="teamMergeCard"><h2>🤝 共同撮影・差分統合（V3.10.75開発版）</h2><p class="muted">A・Bの端末で同じ現場共有IDを入力してください。工事名・住所が違っていても後から写真を統合できます。外部通信は行いません。</p><label for="teamSharedIdInput">現場共有ID</label><input id="teamSharedIdInput" maxlength="48" placeholder="例：KJ-482731"><button type="button" class="big secondary" onclick="saveTeamSharedId()">共有IDを保存</button><p id="teamSharedStatus" role="status"></p><button type="button" class="big secondary" onclick="exportTeamDelta()">📤 この端末の写真を差分ZIP出力</button><div id="teamDownloadBox" class="card hidden"><a id="teamDownloadLink" class="big" style="display:block;padding:12px;background:#075b9d;color:white" download>📥 差分ZIPを保存する</a></div><button type="button" class="big secondary" onclick="document.getElementById('teamImportFile').click()">📥 差分ZIPを取り込む</button><input id="teamImportFile" class="hidden" type="file" accept=".zip" onchange="importTeamDelta(event)"><p id="teamMergeStatus" role="status"></p><p class="muted">統合前に編集プロジェクトZIPでバックアップしてください。既存写真の並び順・画像は変更しません。</p></div><div class="card"><h2>📦 提出</h2><button class="big secondary" id="zipExportBtn" onclick="exportJob()">📦 写真ZIPを出力</button><div class="card" style="background:#f2f8fd;border:1px solid #bcd0e0"><h3>📝 Excel台帳・右側文字欄の一括表示設定</h3><p class="muted">この現場のExcel出力に含める文字欄を選択してください。写真情報や電子小黒板は変更しません。</p><div class="grid2"><label style="display:flex;gap:9px;align-items:center"><input id="ledgerShow_date" type="checkbox" checked style="width:22px;height:22px;flex:none">日付を表示</label><label style="display:flex;gap:9px;align-items:center"><input id="ledgerShow_place" type="checkbox" checked style="width:22px;height:22px;flex:none">場所を表示</label><label style="display:flex;gap:9px;align-items:center"><input id="ledgerShow_content" type="checkbox" checked style="width:22px;height:22px;flex:none">内容を表示</label><label style="display:flex;gap:9px;align-items:center"><input id="ledgerShow_note" type="checkbox" checked style="width:22px;height:22px;flex:none">備考を表示</label></div><p class="muted">チェックを外した項目は全写真分を空欄にします。日付なしの写真帳も作成できます。</p></div><div class="card" style="background:#f2f8fd;border:1px solid #bcd0e0"><h3>📄 Excel最後に手入力用の空白ページを追加</h3><label for="ledgerExtraPages">追加する空白ページ数（1ページ3枠）</label><select id="ledgerExtraPages" aria-label="Excel末尾の空白ページ数"><option value="0">追加しない</option><option value="1">1ページ（3枠）</option><option value="2">2ページ（6枠）</option><option value="3">3ページ（9枠）</option><option value="4">4ページ（12枠）</option><option value="5">5ページ（15枠）</option><option value="6">6ページ（18枠）</option><option value="7">7ページ（21枠）</option><option value="8">8ページ（24枠）</option><option value="9">9ページ（27枠）</option><option value="10">10ページ（30枠）</option></select><p class="muted">Excel出力時だけ追加します。既存写真や撮影データは増減しません。Excelで後から写真を貼り付けて利用してください。</p></div><button class="big" id="excelExportBtn" onclick="exportLedgerExcel()">📗 工事写真台帳Excelを出力</button><div id="downloadReady" class="card hidden" style="border:2px solid #1371a8;background:#eaf5ff"><b>📥 出力ファイルの準備ができました（未保存）</b><p class="small">下の青いボタンを押してスマホに保存してください。保存先は通常「ダウンロード」です。</p><a id="downloadReadyLink" class="big" style="display:block;text-align:center;background:#075b9d;color:white;padding:16px;border-radius:10px;text-decoration:none;font-weight:bold" download>📥 ファイルを保存する</a><p class="small">保存できたかはスマホの「ファイル」アプリで確認してください。</p></div><div id="exportStatus" class="exportStatus hidden" role="status" aria-live="polite"><div id="exportStatusText">処理中…</div><div class="progressTrack"><div class="progressFill" id="exportProgress"></div></div></div><p class="muted">スマホだけで台帳を作成します。出力時に「黒板あり／黒板なし」を選択できます。PC側のVBA・PowerShell・BATは不要です。</p></div></section>
 <section id="photoEdit" class="hidden"><div class="card"><button class="secondary" onclick="cancelPhotoEdit()">← 戻る</button><h2>✏️ 写真情報を編集</h2><p class="muted">元写真は変更せず、台帳情報とZIP出力時の小黒板だけを更新します。JSモードの写真管理情報も黒板のプレビュー・出力に反映します（試験機能）。</p><input id="editPhotoId" type="hidden"><label for="epRegisteredLocation">登録済みの場所から選択（この写真だけ移動）</label><select id="epRegisteredLocation" onchange="changeEditPhotoLocation()"></select><p id="epRegisteredLocationHint" class="muted">登録済み場所を選ぶと、この写真を選択先へ付け替えます。元の場所や他の写真は変更しません。</p><label>棟</label><input id="epBuilding"><label>階数</label><input id="epFloor"><label>部屋名</label><input id="epRoom"><label>場所・区画</label><input id="epPlace"><p class="muted">新しい場所を個別入力して保存すると、②の場所ツリーにも追加されます。登録済みの場所全体の名称変更は、②「場所を選択」の共通編集ボタンから行ってください。</p><div id="editStandardWork"><label>作業</label><select id="epTask"></select><div id="epPhaseWrap"><label>工程</label><select id="epPhase"><option>施工前</option><option>施工中</option><option>施工後</option></select></div></div><label for="editBlackboardMode" class="hidden">黒板の種類</label><select id="editBlackboardMode" class="hidden" onchange="updateJSPhotoFields()"><option value="standard">一般・雑工事用（従来の黒板）</option><option value="simple-green">シンプル緑黒板（写真見本型）</option><option value="js-building-electrical">公共工事用（JS建築電気設備／試験版）</option></select><div id="editBoardTypeNote" class="muted"></div><div id="editJsFields" class="card hidden" style="border:2px solid #8db3cd;background:#f1f8ff"><h3>JS建築電気設備｜写真管理情報（試験機能）</h3><p class="muted">写真分類・工種等を保存します。現時点では電子納品形式の出力や信憑性確認には対応していません。</p><label>写真区分</label><select id="editJsCategory" onchange="updateJSClassFields('edit')"><option value="">選択してください</option><option value="着手前及び完成写真">着手前及び完成写真</option><option value="施工状況写真">施工状況写真</option><option value="安全管理写真">安全管理写真</option><option value="使用材料写真">使用材料写真</option><option value="品質管理写真">品質管理写真</option><option value="出来形管理写真">出来形管理写真</option><option value="災害写真">災害写真</option><option value="事故写真">事故写真</option><option value="その他">その他</option></select><div id="editJsRuleNote" class="muted" role="status" aria-live="polite">写真区分を選択すると必要な入力欄が表示されます。</div><label>工種（契約図書の分類に合わせて入力）</label><input id="editJsWork" placeholder="例：電灯設備工事"><label>種別（施工場所等）</label><input id="editJsType" placeholder="例：管理棟1階"><label>細別（撮影対象等）</label><input id="editJsDetail" placeholder="例：天井内配管"><label>規格・寸法・測定値（補足記録）</label><input id="editJsSpec" placeholder="例：PF管22・支持間隔"><label style="display:flex;align-items:center;gap:8px"><input id="editJsConcealed" type="checkbox" style="width:22px;height:22px">隠ぺい前の撮影</label></div><label>備考</label><input id="epComment"><div class="card" style="background:#f7fafc;margin-top:12px"><h2>🪧 電子小黒板</h2><label>黒板位置</label><select id="epBoardPos"><option value="left">左下</option><option value="right">右下</option><option value="top-left">左上</option><option value="top-right">右上</option></select><label>黒板サイズ</label><select id="epBoardSize"><option value="small" selected>小</option><option value="medium">中</option><option value="one-ninth" disabled>1/9（一括設定中・変更は一括修正で）</option></select><div id="editBoardFields"><b>この写真の黒板表示項目</b><label style="display:flex;align-items:center;gap:9px;margin:9px 0"><input style="width:22px;height:22px" type="checkbox" id="ep_job" checked>工事件名を表示</label><label style="display:flex;align-items:center;gap:9px;margin:9px 0"><input style="width:22px;height:22px" type="checkbox" id="ep_place" checked>工事場所を表示</label><label style="display:flex;align-items:center;gap:9px;margin:9px 0"><input style="width:22px;height:22px" type="checkbox" id="ep_task" checked>施工内容を表示</label><label style="display:flex;align-items:center;gap:9px;margin:9px 0"><input style="width:22px;height:22px" type="checkbox" id="ep_phase" checked>施工段階を表示</label><label style="display:flex;align-items:center;gap:9px;margin:9px 0"><input style="width:22px;height:22px" type="checkbox" id="ep_date" checked>撮影日を表示</label><label style="display:flex;align-items:center;gap:9px;margin:9px 0"><input style="width:22px;height:22px" type="checkbox" id="ep_contractor" checked>施工者を表示</label><label style="display:flex;align-items:center;gap:9px;margin:9px 0"><input style="width:22px;height:22px" type="checkbox" id="ep_comment">備考を黒板に表示</label></div><p class="muted">この写真だけの位置・大きさ・表示項目を変更できます。元写真は変更しません。</p></div><button class="big" onclick="savePhotoEdit()">写真情報を保存</button></div></section>
 <section id="settings" class="smartManageSection hidden"><div class="card"><h2>⚙️ 管理</h2><div class="card"><h2>📥 現場データの読み込み</h2><button class="big secondary" onclick="defFile.click()">📥 現場定義ファイルを読み込む</button><input id="defFile" type="file" accept="application/json,.json" class="hidden" onchange="importDefinition(event)"><button class="big secondary" onclick="projectImportFile.click()">📥 編集プロジェクトZIPを読み込む</button><p class="muted">現場が未登録でも、別端末で保存した編集プロジェクトZIPから現場・場所・撮影済み写真を復元できます。</p><div id="homeProjectTransferStatus" class="small" role="status" aria-live="polite"></div></div><div id="manageJobs"></div><div class="smartDangerZone"><p>危険な操作：削除すると端末内の登録データが失われます。必要なZIPバックアップを確認してください。</p><button class="big danger" onclick="clearData()">⚠️ 全データ削除</button></div></div></section></main>
@@ -830,7 +836,7 @@ async function photo(ev){
   show('job');capture.classList.remove('hidden');
   try{restoreCapturePosition()}catch(uiError){console.warn('写真取り込み時の画面復帰に失敗',uiError)}
   await nextPaint();
-  const data=await originalQuality(f);let seq=1,jobCountBefore=0;
+  const data=await standardPhoto(f);let seq=1,jobCountBefore=0;
   saved.textContent='⏳ 既存写真の枚数・撮影連番を確認中…';await nextPaint();
   await scanPhotoRecords(p=>{if(p.jobId===captureJob.id){jobCountBefore++;if(p.locationId===captureLoc.id&&p.task===captureTask)seq++}});
   const parts=[fmt(d),captureLoc.building,captureLoc.floor,captureLoc.room,captureLoc.place,captureTask,ph,String(seq).padStart(3,'0')].filter(Boolean).map(safe);
@@ -924,8 +930,76 @@ async function bulkPhotoAction(kind){
  }catch(err){status.textContent='⚠️ 一括操作に失敗：'+err.message}
  finally{bulkPhotoBusy=false;updateLedgerSelectionCount()}
 }
+function saveReducedPhoto(p,data){
+ return new Promise((resolve,reject)=>{
+  const tx=db.transaction('photos','readwrite'),store=tx.objectStore('photos'),req=store.get(p.id);
+  tx.oncomplete=()=>resolve();
+  tx.onabort=()=>reject(tx.error||Error('写真が変更されたため停止しました'));
+  req.onsuccess=()=>{
+   const current=req.result;
+   if(!current||current.jobId!==p.jobId||current.data!==p.data||job?.id!==p.jobId){tx.abort();return}
+   current.data=data;
+   store.put(current);
+  }
+ })
+}
+async function reduceStoredPhotos(input){
+ const files=Array.from(input.files);input.value='';
+ if(!files.length||!job||bulkPhotoBusy||photoSaveBusy||photoMoveBusy||zipExportBusy||projectTransferBusy)return;
+ const jid=job.id,ids=new Set(ledgerSelectedIds),verified=new Map(),parts=new Set(),seen=new Set(),paths=new Set();
+ if(!ids.size)return alert('写真を選択してください');
+ const status=document.getElementById('bulkPhotoOperationStatus');
+ const report=t=>status.textContent=t;
+ const guard=()=>{if(job?.id!==jid||ids.size!==ledgerSelectedIds.size||[...ids].some(id=>!ledgerSelectedIds.has(id)))throw Error('現場または選択が変わりました')};
+ const digest=async data=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',dataUrlBytes(data)))).join('.');
+ let changed=0,skipped=0,savedBytes=0,setId,total;
+ const summary=()=>changed+'枚を圧縮、'+skipped+'枚を維持。画像データを約'+(savedBytes/1048576).toFixed(2)+' MB削減';
+ bulkPhotoBusy=true;updateLedgerSelectionCount();
+ try{
+  if(typeof JSZip==='undefined'||!globalThis.crypto?.subtle)throw Error('ZIPと照合機能が利用できるHTTPS環境で実行してください');
+  for(const [i,file] of files.entries()){
+   guard();report('編集ZIPを照合中 '+(i+1)+' / '+files.length);
+   const z=await JSZip.loadAsync(file,{checkCRC32:true}),entry=z.file('edit_project.json');
+   if(!entry)throw Error('提出用ではなく編集プロジェクトZIPを選択してください');
+   const m=JSON.parse(await entry.async('string')),s=m.split;
+   if(m.format!=='iwasaki-edit-project'||m.version!==1||m.job?.id!==jid||!m.job.name||!Array.isArray(m.job.locations)||!Array.isArray(m.photos)||!m.photos.length)throw Error('この現場の編集ZIPを選択してください');
+   if(!i){setId=s?.setId;total=s?.totalPhotos??m.photos.length}
+   const part=s?.partIndex??1;
+   if((s?(!s.setId||s.setId!==setId||s.totalPhotos!==total||s.partCount!==files.length):files.length!==1)||!Number.isInteger(part)||part<1||part>files.length||parts.has(part))throw Error('同じバックアップの全partを選択してください');
+   parts.add(part);
+   for(const r of m.photos){
+    const id=r.metadata?.id,path=r.imagePath;
+    if(seen.has(id)||r.metadata?.jobId!==jid||paths.has(path)||!/^images\/[0-9]{5}\.(jpg|png|webp)$/.test(path)||!z.file(path)||!/^image\/(jpeg|jpg|png|webp)$/.test(r.mime))throw Error('編集ZIPの写真情報が不正です');
+    seen.add(id);paths.add(path);
+    if(!ids.has(id))continue;
+    const p=await getSinglePhotoById(id);
+    if(!p||p.jobId!==jid||p.data!=='data:'+r.mime+';base64,'+await z.file(path).async('base64'))throw Error('原画像が一致しません。編集ZIPを作り直してください');
+    verified.set(id,await digest(p.data));
+   }
+  }
+  guard();
+  if(seen.size!==total||verified.size!==ids.size)throw Error('選択写真の全原画像を確認できません');
+  if(!confirm('原画像を照合しました。選択した'+ids.size+'枚のうち容量が減る写真を長辺最大1920px・JPEG品質85％で上書きします。Exifは失われます。原本は編集ZIPから別現場として復元できます。途中停止時は処理済み分が残ります。実行しますか？')){report('中止しました。写真は変更していません');return}
+  for(const id of ids){
+   guard();report('圧縮中 '+(changed+skipped+1)+' / '+ids.size+'枚');
+   const p=await getSinglePhotoById(id);
+   if(!p||p.jobId!==jid||await digest(p.data)!==verified.get(id))throw Error('照合後に写真が変わりました');
+   const data=await standardPhoto(p.data),diff=dataUrlBytes(p.data).length-dataUrlBytes(data).length;
+   if(diff<=0){skipped++;continue}
+   const probe=new Image();probe.src=data;await probe.decode();
+   if(!probe.naturalWidth||!probe.naturalHeight||Math.max(probe.naturalWidth,probe.naturalHeight)>1920)throw Error('変換結果を確認できません');
+   probe.src='';guard();await saveReducedPhoto(p,data);changed++;savedBytes+=diff;
+  }
+  report('完了　'+summary());
+ }catch(e){report('停止　'+summary()+'。'+e.message)}
+ finally{
+  bulkPhotoBusy=false;updateLedgerSelectionCount();
+  if(changed){ledgerThumbnailCache.clear();if(job?.id===jid){ledgerSelectedIds.clear();await renderLedgerOrder();void renderToday().catch(console.warn)}}
+ }
+}
+
 function bulkDeleteSelectedPhotos(){void bulkPhotoAction('delete')}
-function updateLedgerSelectionCount(){ledgerPhotoSelectionStatus.textContent=ledgerSelectedIds.size?'選択中：'+ledgerSelectedIds.size+'枚 ／ 写真をドラッグすると選択した'+ledgerSelectedIds.size+'枚を一括移動します':'選択中：0枚 ／ 写真をドラッグすると1枚だけ移動します';for(const id of ['bulkDeletePhotosBtn','selectedZipExportBtn']){const btn=document.getElementById(id);if(btn)btn.disabled=!ledgerSelectedIds.size||bulkPhotoBusy||zipExportBusy}}
+function updateLedgerSelectionCount(){ledgerPhotoSelectionStatus.textContent=ledgerSelectedIds.size?'選択中：'+ledgerSelectedIds.size+'枚 ／ 写真をドラッグすると選択した'+ledgerSelectedIds.size+'枚を一括移動します':'選択中：0枚 ／ 写真をドラッグすると1枚だけ移動します';for(const id of ['bulkDeletePhotosBtn','selectedZipExportBtn','compactZip','reduceBtn']){const btn=document.getElementById(id);if(btn)btn.disabled=!ledgerSelectedIds.size||bulkPhotoBusy||zipExportBusy}}
 function toggleLedgerPhotoSelection(id,checked){if(checked)ledgerSelectedIds.add(id);else ledgerSelectedIds.delete(id);const row=document.querySelector('#photoOrderList .orderItem[data-photo-id="'+id+'"]');if(row)row.classList.toggle('bulk-selected',checked);updateLedgerSelectionCount()}
 async function selectVisibleLedgerPhotos(){if(!job)return;for(const p of filteredLedgerPhotos(await orderedPhotosForJob(job)))ledgerSelectedIds.add(p.id);renderLedgerOrder()}
 function clearLedgerPhotoSelection(){ledgerSelectedIds.clear();renderLedgerOrder()}
@@ -1667,37 +1741,29 @@ function addBoardData(data,info,pos,size,fields,forLedger=false){if(info.photoMo
   const contentTop=by+rowH*2,innerPad=Math.min(pad,contentH*.08),lineH=(contentH-innerPad*2)/Math.max(1,lines.length),fontPx=Math.min(Math.round(fs*.9),lineH*.78);
   x.save();x.beginPath();x.rect(bx+pad,contentTop+innerPad,bw-pad*2,contentH-innerPad*2);x.clip();x.font='bold '+fontPx+'px sans-serif';x.textBaseline='middle';
   lines.forEach((t,i)=>x.fillText(t,bx+pad,contentTop+innerPad+lineH*(i+.5),bw-pad*2));x.restore();
- }else lines.forEach((t,i)=>x.fillText(fit(t,bw-pad*2),bx+pad,by+rowH*2+pad+i*Math.round(fs*1.35)));x.textBaseline='middle';x.font='bold '+fs+'px sans-serif';if(fields.contractor!==false)x.fillText('施工者',bx+pad,by+rowH*2+contentH+rowH/2);x.font='bold '+Math.round(fs*.9)+'px sans-serif';if(fields.contractor!==false)x.fillText(fit(info.contractor||'',bw-labelW-pad*2),bx+labelW+pad,by+rowH*2+contentH+rowH/2);ok(forLedger?c:c.toDataURL('image/jpeg',.98))};im.onerror=()=>ng(new Error('画像を読み込めませんでした'));im.src=data})}function originalQuality(f){
- return new Promise((resolve,reject)=>{
-  if(!f||!f.size){reject(new Error('画像ファイルが空です。別の画像で確認してください。'));return}
-  if(f.type==='image/jpeg'||f.type==='image/jpg'){
-   const reader=new FileReader();
-   reader.onload=()=>typeof reader.result==='string'&&reader.result.startsWith('data:image/')?resolve(reader.result):reject(new Error('JPEG画像を読み取れませんでした'));
-   reader.onerror=()=>reject(reader.error||new Error('JPEG画像の読み込みに失敗しました'));
-   reader.onabort=()=>reject(new Error('画像ファイルの読み込みが中断されました'));
-   try{reader.readAsDataURL(f)}catch(err){reject(err)}
-   return;
+ }else lines.forEach((t,i)=>x.fillText(fit(t,bw-pad*2),bx+pad,by+rowH*2+pad+i*Math.round(fs*1.35)));x.textBaseline='middle';x.font='bold '+fs+'px sans-serif';if(fields.contractor!==false)x.fillText('施工者',bx+pad,by+rowH*2+contentH+rowH/2);x.font='bold '+Math.round(fs*.9)+'px sans-serif';if(fields.contractor!==false)x.fillText(fit(info.contractor||'',bw-labelW-pad*2),bx+labelW+pad,by+rowH*2+contentH+rowH/2);ok(forLedger?c:c.toDataURL('image/jpeg',.98))};im.onerror=()=>ng(new Error('画像を読み込めませんでした'));im.src=data})}async function standardPhoto(source){
+ const im=new Image(), c=document.createElement('canvas');
+ const url=typeof source==='string'?source:URL.createObjectURL(source);
+ try{
+  im.src=url;await im.decode();
+  const w=im.naturalWidth,h=im.naturalHeight;
+  if(!w||!h)throw Error('画像サイズを確認できません');
+  const scale=Math.min(1,1920/Math.max(w,h));
+  c.width=Math.max(1,Math.round(w*scale));c.height=Math.max(1,Math.round(h*scale));
+  const ctx=c.getContext('2d');
+  ctx.fillStyle='#fff';ctx.fillRect(0,0,c.width,c.height);
+  ctx.imageSmoothingQuality='high';ctx.drawImage(im,0,0,c.width,c.height);
+  const result=c.toDataURL('image/jpeg',.85);
+  if(!result.startsWith('data:image/jpeg;base64,'))throw Error('標準圧縮に失敗しました');
+  if(scale===1){
+   if(typeof source==='string'&&/^data:image\/jpeg;/i.test(source)&&source.length<=result.length)return source;
+   if(source instanceof Blob&&source.type==='image/jpeg'&&source.size<=dataUrlBytes(result).length)
+    return await new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=()=>reject(r.error);r.readAsDataURL(source)});
   }
-  let url;try{url=URL.createObjectURL(f)}catch(err){reject(err);return}
-  const im=new Image();
-  const cleanup=()=>{im.onload=null;im.onerror=null;URL.revokeObjectURL(url)};
-  im.onload=()=>{
-   try{
-    const w=im.naturalWidth||im.width,h=im.naturalHeight||im.height;
-    if(!w||!h)throw new Error('画像のサイズを読み取れません');
-    const c=document.createElement('canvas');c.width=w;c.height=h;
-    if(c.width!==w||c.height!==h)throw new Error('画像サイズが端末の処理上限を超えています');
-    const ctx=c.getContext('2d');if(!ctx)throw new Error('画像の変換領域を確保できません');
-    ctx.drawImage(im,0,0,w,h);
-    const jpg=c.toDataURL('image/jpeg',.98);
-    if(!jpg.startsWith('data:image/jpeg')||jpg.length<100)throw new Error('画像のJPEG変換に失敗しました');
-    cleanup();resolve(jpg);
-   }catch(err){cleanup();reject(err)}
-  };
-  im.onerror=()=>{cleanup();reject(new Error('画像形式を読み取れません。JPEGまたはPNGを選択してください'))};
-  try{im.src=url}catch(err){cleanup();reject(err)}
- });
-}// V3.10.75: compress only copies embedded in Excel; keep IndexedDB originals and ZIP archive unchanged.
+  return result;
+ }finally{im.src='';c.width=c.height=0;if(typeof source!=='string')URL.revokeObjectURL(url)}
+}
+// V3.10.75: compress only copies embedded in Excel; keep IndexedDB originals and ZIP archive unchanged.
 // Ver43 album photo anchor covers column A and rows 2-11 (approx. 1.21:1).
 // Letterbox the EXCEL-ONLY bitmap so Excel's legacy stretch anchor never changes image/blackboard proportions.
 // V3.10.75: Preserve V3.10.61's natural-aspect Excel bitmap for landscape photos.
@@ -1797,7 +1863,7 @@ function buildArchiveBlob(z,type,onProgress){
   stream.resume();
  });
 }
-async function makeZip(js,filenameBase,allMode=false,selectedIds=null){
+async function makeZip(js,filenameBase,allMode=false,selectedIds=null,compact=false){
  // Obtain a consistent snapshot without a separate getAll for the count.
  const chosen=selectedIds instanceof Set?selectedIds:null;
  const groups=new Map(js.map(j=>[j.id,[]]));
@@ -1815,6 +1881,7 @@ async function makeZip(js,filenameBase,allMode=false,selectedIds=null){
  if(chosen&&total!==chosen.size)throw new Error('選択写真が見つかりません。選択し直してください。');
  let z=new JSZip(),n=0,manifest={app:'岩﨑電気工事 工事写真DX',format:'photo-manifest',version:1,exportedAt:new Date().toISOString(),photos:[]};for(let j of js){const ordered=sortJobPhotos(groups.get(j.id));
  for(let p of ordered){if(!p||p.jobId!==j.id)throw new Error('選択写真が見つかりません。現場または選択状態をご確認ください。');reportPhotoZip('📷 黒板付き写真を作成中 '+(n+1)+' / '+total+'枚',total?Math.floor(n/total*78):0,allMode);await new Promise(r=>setTimeout(r,0));let l=(j.locations||[]).find(x=>x.id===p.locationId),building=l?l.building||'':p.building||'',floor=l?l.floor||'':p.floor||'',room=l?l.room||'':p.room||'',place=l?l.place||'':p.place||'',parts=[building,floor,room,place].filter(Boolean),baseName=photoFilename(p,{building,floor,room,place});let noBoard=z.folder('02_黒板なし').folder(safe(j.name));for(let x of parts)noBoard=noBoard.folder(safe(x));noBoard=noBoard.folder(safe(p.task||'作業未設定'));if(p.phase)noBoard=noBoard.folder(safe(p.phase));// Reuse one decoded byte array for the original and the temporary image source.
+ if(compact)p.data=await standardPhoto(p.data);
  const original=dataUrlBytes(p.data);
  const mime=/^data:(image\/[a-z0-9.+-]+);/i.exec(p.data)?.[1]||'image/jpeg';
  noBoard.file(baseName,original);
@@ -1827,10 +1894,10 @@ async function makeZip(js,filenameBase,allMode=false,selectedIds=null){
    const jpeg=await new Promise((resolve,reject)=>board.toBlob(blob=>{
     if(!blob||blob.type!=='image/jpeg'){reject(new Error('黒板付き写真を作成できません'));return}
     resolve(blob)
-   },'image/jpeg',.98));
+   },'image/jpeg',compact ? .85 : .98));
    withBoard.file(baseName,await jpeg.arrayBuffer());
   }else{
-   const data=board instanceof HTMLCanvasElement?board.toDataURL('image/jpeg',.98):board;
+   const data=board instanceof HTMLCanvasElement?board.toDataURL('image/jpeg',compact ? .85 : .98):board;
    withBoard.file(baseName,dataUrlBytes(data));
   }
  }finally{
@@ -2423,7 +2490,7 @@ function drawingXml(chunk){
 }
 async function runZipExport(js,name,allMode=false){if(!checkBulkBoardBeforeExport()||zipExportBusy)return;zipExportBusy=true;let btn=document.getElementById(allMode?'allZipExportBtn':'zipExportBtn');if(btn){btn.disabled=true;btn.textContent='⏳ ZIP出力中…'}clearReadyDownload(allMode);reportPhotoZip('⏳ 写真を確認中…',0,allMode);await nextPaint();try{if(typeof JSZip==='undefined')throw new Error('ZIPライブラリを読み込めません。インターネット接続を確認してください');await makeZip(js,name,allMode)}catch(err){setExportStatus('⚠️ ZIP出力失敗：'+err.message,0,allMode)}finally{endPhotoZip();if(btn){btn.disabled=false;btn.textContent=allMode?'全現場をZIP出力':'📦 写真ZIPを出力'}}}
 async function exportJob(){if(job)await runZipExport([job],job.name)}
-async function exportSelectedPhotosZip(){
+async function exportSelectedPhotosZip(compact=false){
  if(!job)return alert('先に現場を開いてください。');
  if(zipExportBusy)return;
  const selected=new Set(ledgerSelectedIds);
@@ -2439,14 +2506,14 @@ async function exportSelectedPhotosZip(){
   return alert('現場または選択が変更されました。選択内容を確認してください。');
  const valid=new Set(metadata.map(p=>p.id));
  if([...selected].some(id=>!valid.has(id)))return alert('選択写真が現在の現場にありません。画面を更新し、もう一度選択してください。');
- if(!confirm('選択した'+selected.size+'枚だけを提出用写真ZIPに出力しますか？\n黒板あり・黒板なし・一覧CSVを含みます。元写真は変更しません。'))return;
+ if(!confirm(compact?'選択した'+selected.size+'枚を標準圧縮してZIP出力しますか？ 黒板あり・なしと一覧CSVを含みます。保存済み写真は変更しません。再変換した画像のExifは引き継ぎません。':'選択した'+selected.size+'枚だけを提出用写真ZIPに出力しますか？\n黒板あり・黒板なし・一覧CSVを含みます。元写真は変更しません。'))return;
  if(btn){btn.disabled=true;btn.textContent='⏳ 選択写真をZIP作成中…'}
  updateLedgerSelectionCount();
  clearReadyDownload(false);
  reportPhotoZip('⏳ 選択した'+selected.size+'枚のZIPを準備中…',0,false);
  await new Promise(resolve=>setTimeout(resolve,0));
   if(typeof JSZip==='undefined')throw new Error('ZIPライブラリを読み込めません。');
-  await makeZip([currentJob],currentJob.name+'_選択'+selected.size+'枚',false,selected);
+  await makeZip([currentJob],currentJob.name+(compact?'_標準圧縮':'')+'_選択'+selected.size+'枚',false,selected,compact);
  }catch(err){setExportStatus('⚠️ 選択写真ZIP出力失敗：'+(err?.message||err),0,false)}
  finally{endPhotoZip();if(btn)btn.textContent='📦 選択した写真だけZIP出力';updateLedgerSelectionCount()}
 }async function renderManageJobs(){let js=await all('jobs'),{perJob}=await photoCounts();manageJobs.innerHTML=js.length?js.map(j=>`<div class="card"><b>📁 ${e(j.name)}</b><br><span class="small">${perJob.get(String(j.id))||0}枚</span><button class="big secondary" onclick="openJob('${j.id}').then(()=>editJobInfo())">✏️ 現場情報を編集</button><button class="big danger" onclick="deleteJob('${j.id}')">この現場と写真を削除</button></div>`).join(''):'<div class="empty">登録された現場はありません。</div>'}// V3.10.110: delete a job without getAll('photos'), retaining atomicity across both stores.
@@ -2488,7 +2555,7 @@ async function deleteJob(id){
   alert('現場の削除に失敗しました。データの状態を確認してください。\n'+(err?.message||String(err)));
  }finally{deleteJobBusy=false;buttons.forEach(b=>b.disabled=false)}
 }
-async function clearData(){if(!confirm('全データを削除しますか？'))return;let tx=db.transaction(['jobs','photos'],'readwrite');tx.objectStore('jobs').clear();tx.objectStore('photos').clear();tx.oncomplete=home}document.addEventListener('DOMContentLoaded',()=>{if(document.getElementById('jcontractor'))jcontractor.value=localStorage.getItem('lastContractor')||'';});if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js?v=4123prod1',{updateViaCache:'none'});
+async function clearData(){if(!confirm('全データを削除しますか？'))return;let tx=db.transaction(['jobs','photos'],'readwrite');tx.objectStore('jobs').clear();tx.objectStore('photos').clear();tx.oncomplete=home}document.addEventListener('DOMContentLoaded',()=>{if(document.getElementById('jcontractor'))jcontractor.value=localStorage.getItem('lastContractor')||'';});if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js?v=4125prod1',{updateViaCache:'none'});
 // Read-only photo preview; transforms affect the displayed image, never the stored record.
 let photoPreviewRequest=0,photoPreviewState=null,photoPreviewIds=[],photoPreviewIndex=-1;
 let photoPreviewMode='original',photoPreviewCurrent=null,photoPreviewRenderRequest=0;
