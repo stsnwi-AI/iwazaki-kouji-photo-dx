@@ -1,4 +1,4 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123b5d"><link rel="manifest" href="manifest.json?v=4125prod1"><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png"><title>岩﨑電気工事｜工事写真DX V3.10.125</title><style>*{box-sizing:border-box}body{margin:0;background:#f3f5f7;color:#18232c;font-family:Arial,'Noto Sans JP',sans-serif}header{background:#123b5d;color:#fff;padding:16px;position:sticky;top:0;z-index:5}main{max-width:760px;margin:auto;padding:14px 14px 90px}.card{background:#fff;border-radius:14px;padding:16px;margin-bottom:12px;box-shadow:0 1px 5px #0001}h2{font-size:17px;margin:0 0 12px}.muted,.small{font-size:13px;color:#68757d}button{border:0;border-radius:10px;padding:12px 14px;font-size:15px;font-weight:bold;background:#123b5d;color:#fff}button.secondary{background:#dce9f4;color:#123b5d;border:2px solid #779ab5}button:active,button.pressed{background:#1679ba!important;color:#fff!important;transform:scale(.97);box-shadow:inset 0 2px 5px #0004}button:disabled{opacity:.52;cursor:wait}button{touch-action:manipulation;transition:background-color .08s,transform .08s} .orderBtns button{min-width:40px;min-height:42px}
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123b5d"><link rel="manifest" href="manifest.json?v=4126prod1"><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png"><title>岩﨑電気工事｜工事写真DX V3.10.126</title><style>*{box-sizing:border-box}body{margin:0;background:#f3f5f7;color:#18232c;font-family:Arial,'Noto Sans JP',sans-serif}header{background:#123b5d;color:#fff;padding:16px;position:sticky;top:0;z-index:5}main{max-width:760px;margin:auto;padding:14px 14px 90px}.card{background:#fff;border-radius:14px;padding:16px;margin-bottom:12px;box-shadow:0 1px 5px #0001}h2{font-size:17px;margin:0 0 12px}.muted,.small{font-size:13px;color:#68757d}button{border:0;border-radius:10px;padding:12px 14px;font-size:15px;font-weight:bold;background:#123b5d;color:#fff}button.secondary{background:#dce9f4;color:#123b5d;border:2px solid #779ab5}button:active,button.pressed{background:#1679ba!important;color:#fff!important;transform:scale(.97);box-shadow:inset 0 2px 5px #0004}button:disabled{opacity:.52;cursor:wait}button{touch-action:manipulation;transition:background-color .08s,transform .08s} .orderBtns button{min-width:40px;min-height:42px}
 .orderBtns .photoActionBtn{min-width:64px;min-height:46px;position:relative;border:2px solid transparent;transition:transform .1s,background-color .1s,box-shadow .1s}
 .orderBtns .photoActionBtn:focus-visible{outline:3px solid #e6aa1e;outline-offset:2px}
 .orderBtns .photoActionBtn:active,.orderBtns .photoActionBtn.photoActionPending{transform:scale(.94);color:#fff!important;box-shadow:0 0 0 3px #ffce5c,inset 0 3px 6px #0005}
@@ -303,7 +303,7 @@ body:has(#repeatCaptureButton:not(.hidden)) #job{padding-bottom:172px}
 #zipMeter strong{font-size:22px;color:#9bf5da}#zipMeter time{float:right;margin-top:5px}
 #zipMeter progress{display:block;width:100%;height:12px;accent-color:#28cda2;margin:4px 0}
 </style></head><body>
-<header><b>岩﨑電気工事｜工事写真DX V3.10.125</b><br><small>現場・場所・作業・施工段階を写真に自動紐付け</small></header><main>
+<header><b>岩﨑電気工事｜工事写真DX V3.10.126</b><br><small>現場・場所・作業・施工段階を写真に自動紐付け</small></header><main>
 <section id="home" class="smartHome">
 <div class="smartHero"><div class="smartHeroEyebrow">CONSTRUCTION PHOTO MANAGEMENT</div><h1>工事写真DX</h1><p>新しい現場を登録するか、一覧から選んでください。</p><div class="smartHeroActions"><button type="button" class="smartPrimaryAction" onclick="show('new')">＋ 新しい現場を登録</button></div></div>
 <div class="smartHomeStats"><div class="smartStatCard"><span>登録現場</span><strong id="homeJobCount">—</strong><small>件</small></div><div class="smartStatCard"><span>本日の撮影</span><div id="today" aria-live="polite">集計中…</div></div></div>
@@ -353,6 +353,13 @@ body:has(#repeatCaptureButton:not(.hidden)) #job{padding-bottom:172px}
 <div id="photoPreviewModeBar" role="group" aria-label="写真表示の切り替え"><button id="photoPreviewOriginalBtn" type="button" aria-pressed="true" onclick="setPhotoPreviewMode('original')">元画像</button><button id="photoPreviewBoardBtn" type="button" aria-pressed="false" onclick="setPhotoPreviewMode('board')">黒板あり</button></div><p id="photoPreviewHint">元画像と黒板ありを切り替えて確認できます。写真データは変更しません。前／次で写真を切替。ピンチ・＋／−で拡大できます。</p>
 <div id="photoPreviewStage"><img id="photoPreviewImage" alt="撮影済み写真の元画像" draggable="false"></div>
 </dialog>
+<dialog id="zipQualityDialog" aria-labelledby="zipQualityTitle" style="width:min(92vw,460px);max-height:88vh;border:0;border-radius:16px;color:#153552;padding:20px">
+<form method="dialog"><h2 id="zipQualityTitle">現場ZIPの取り込み画質</h2>
+<p id="zipQualityInfo" style="white-space:pre-line;overflow-wrap:anywhere"></p>
+<label style="display:block;padding:14px;background:#e6f4ef;border-radius:10px"><input style="width:auto" type="radio" name="quality" value="standard" checked> 標準圧縮して取り込む（推奨）<br><small>長辺最大1920px・JPEG品質85％。容量が減る写真だけ変換します。変換するとExifは失われます。</small></label>
+<label style="display:block;padding:14px"><input style="width:auto" type="radio" name="quality" value="original"> 元の画質で取り込む<br><small>ZIP内の画像をそのまま復元します。</small></label>
+<p>元のZIPは変更しません。別現場として取り込む場合、現在の現場も残ります。</p>
+<button value="next">次へ</button><button class="secondary" value="cancel">キャンセル</button></form></dialog>
 <dialog id="projectImportCompareDialog" aria-labelledby="projectImportCompareHeading" style="width:min(96vw,620px);max-height:85vh;border:2px solid #779ab5;border-radius:14px;padding:18px">
 <h2 id="projectImportCompareHeading">📥 編集ZIPの復元内容を比較</h2>
 <div id="projectImportCompareSummary" style="white-space:pre-wrap;line-height:1.6;background:#f2f7fb;padding:12px;border-radius:8px"></div>
@@ -2157,6 +2164,14 @@ function compareEditProjectBeforeImport(existing,localPhotos,manifest,file){
   dialog.showModal();
  });
 }
+async function pickZipQuality(description){
+ const d=document.getElementById('zipQualityDialog'),form=d.querySelector('form');
+ form.reset();d.returnValue='';
+ document.getElementById('zipQualityInfo').textContent=description;
+ d.showModal();
+ await new Promise(resolve=>d.addEventListener('close',resolve,{once:true}));
+ return d.returnValue==='next'?form.elements.namedItem('quality').value:null;
+}
 async function importEditProject(event){
  const files=[...(event.target.files||[])];event.target.value='';if(!files.length)return;
  if(projectTransferBusy||projectDownloadSequenceBusy)return alert('別の処理が実行中です。');
@@ -2188,6 +2203,10 @@ async function importEditProject(event){
   }
   let existing=(await all('jobs')).find(j=>j.id===manifest.job.id);
   let description='現場：'+manifest.job.name+'\n写真：'+manifest.photos.length+'枚\n書き出し日時：'+(manifest.exportedAt||'不明');
+  const quality=await pickZipQuality(description);
+  if(!quality){projectStatus('取り込みを中止しました');return}
+  const compress=quality==='standard',qualityText=compress?'標準圧縮':'元の画質';
+  let reduced=0,bytesSaved=0;
   let replace=false,localPhotos=[];
   if(existing){
    let scanned=0;
@@ -2198,8 +2217,8 @@ async function importEditProject(event){
    const choice=await compareEditProjectBeforeImport(existing,localPhotos,manifest,{name:files.length===1?files[0].name:files.length+'個の分割ZIP（'+files[0].name+' ほか）'});
    if(choice==='cancel')return;
    replace=choice==='replace';
-   if(replace&&!confirm('最終確認：この端末の「'+existing.name+'」と写真'+localPhotos.length+'枚を削除し、ZIP内の'+manifest.photos.length+'枚に置き換えます。\nこの操作は元に戻せません。本当に上書きしますか？'))return;
-  }else if(!confirm(description+'\n\nこの編集プロジェクトを新しい現場として読み込みますか？'))return;
+   if(replace&&!confirm('取り込み画質：'+qualityText+'\n最終確認：この端末の「'+existing.name+'」と写真'+localPhotos.length+'枚を削除し、ZIP内の'+manifest.photos.length+'枚に置き換えます。\nこの操作は元に戻せません。本当に上書きしますか？'))return;
+  }else if(!confirm(description+'\n取り込み画質：'+qualityText+'\n\nこの編集プロジェクトを新しい現場として読み込みますか？'))return;
   // Prepare and validate every image BEFORE changing IndexedDB.
   let newJob=structuredClone(manifest.job),oldJobId=newJob.id;
   if(existing&&!replace){newJob.id='j'+Date.now()+Math.random().toString(36).slice(2,8);newJob.name+='（取り込み）'}
@@ -2211,25 +2230,30 @@ async function importEditProject(event){
    const raw=await imageZips.get(path).file(path).async('uint8array');
    if(!raw.length)throw new Error('写真データが空です：'+(i+1));
    const blob=new Blob([raw],{type:rec.mime});
-   const probe=new Image(),url=URL.createObjectURL(blob);
+   let data;
+   if(compress){
+    const candidate=await standardPhoto(blob);
+    const delta=raw.length-dataUrlBytes(candidate).length;
+    if(delta>0){data=candidate;reduced++;bytesSaved+=delta}
+   }
+   const probe=new Image(),url=data||URL.createObjectURL(blob);
    try{
-    probe.src=url;
-    await probe.decode();
-    if(!probe.naturalWidth||!probe.naturalHeight)throw new Error();
+    probe.src=url;await probe.decode();
+    if(!probe.naturalWidth||!probe.naturalHeight)throw Error();
    }catch{
-    throw new Error('写真を開けません（'+(i+1)+'枚目）。保存済みの写真は変更していません。');
-   }finally{probe.removeAttribute('src');URL.revokeObjectURL(url)}
-   const data=await new Promise((resolve,reject)=>{
+    throw Error('写真を開けません（'+(i+1)+'枚目）。保存済みの写真は変更していません。');
+   }finally{probe.removeAttribute('src');if(!data)URL.revokeObjectURL(url)}
+   if(!data)data=await new Promise((resolve,reject)=>{
     const reader=new FileReader();
     reader.onload=()=>resolve(reader.result);
-    reader.onerror=reader.onabort=()=>reject(reader.error||new Error('画像変換を中断しました'));
+    reader.onerror=reader.onabort=()=>reject(reader.error||Error('画像変換を中断しました'));
     reader.readAsDataURL(blob);
    });
    const p={...rec.metadata,data,jobId:newJob.id};
    delete p.id;
    return p;
   }
-  const batchSize=2;
+  const batchSize=compress?1:2;
   for(let i=0;i<manifest.photos.length;i+=batchSize){
    const ready=await Promise.allSettled(manifest.photos.slice(i,i+batchSize).map((_,k)=>prepareRecord(i+k)));
    for(const item of ready){
@@ -2238,7 +2262,7 @@ async function importEditProject(event){
    }
    if(i===0||photoRecords.length===manifest.photos.length||performance.now()-lastImageReport>=100){
     lastImageReport=performance.now();
-    projectStatus('画像を検証中 '+photoRecords.length+' / '+manifest.photos.length+'枚');await nextPaint();
+    projectStatus((compress?'画像を圧縮・検証中 ':'画像を検証中 ')+photoRecords.length+' / '+manifest.photos.length+'枚');await nextPaint();
    }
   }
   // One transaction ensures replace/import is all-or-nothing on storage failure.
@@ -2290,7 +2314,7 @@ async function importEditProject(event){
    });
   });
   projectStatus('✓ 取り込み完了：'+manifest.photos.length+'枚');
-  alert('編集プロジェクトを読み込みました。\n現場：'+newJob.name+'\n写真：'+photoRecords.length+'枚');
+  alert('編集プロジェクトを読み込みました。\n現場：'+newJob.name+'\n写真：'+photoRecords.length+'枚\n'+qualityText+(compress?'（'+reduced+'枚を圧縮、ZIP内の画像合計から約'+(bytesSaved/1048576).toFixed(2)+' MB削減）':''));
   await openJob(newJob.id);
  }catch(err){projectStatus('⚠️ 読み込み失敗：'+err.message);alert('編集プロジェクトを読み込めませんでした：'+err.message)}
  finally{projectTransferBusy=false}
@@ -2555,7 +2579,7 @@ async function deleteJob(id){
   alert('現場の削除に失敗しました。データの状態を確認してください。\n'+(err?.message||String(err)));
  }finally{deleteJobBusy=false;buttons.forEach(b=>b.disabled=false)}
 }
-async function clearData(){if(!confirm('全データを削除しますか？'))return;let tx=db.transaction(['jobs','photos'],'readwrite');tx.objectStore('jobs').clear();tx.objectStore('photos').clear();tx.oncomplete=home}document.addEventListener('DOMContentLoaded',()=>{if(document.getElementById('jcontractor'))jcontractor.value=localStorage.getItem('lastContractor')||'';});if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js?v=4125prod1',{updateViaCache:'none'});
+async function clearData(){if(!confirm('全データを削除しますか？'))return;let tx=db.transaction(['jobs','photos'],'readwrite');tx.objectStore('jobs').clear();tx.objectStore('photos').clear();tx.oncomplete=home}document.addEventListener('DOMContentLoaded',()=>{if(document.getElementById('jcontractor'))jcontractor.value=localStorage.getItem('lastContractor')||'';});if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js?v=4126prod1',{updateViaCache:'none'});
 // Read-only photo preview; transforms affect the displayed image, never the stored record.
 let photoPreviewRequest=0,photoPreviewState=null,photoPreviewIds=[],photoPreviewIndex=-1;
 let photoPreviewMode='original',photoPreviewCurrent=null,photoPreviewRenderRequest=0;
