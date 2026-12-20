@@ -1,4 +1,4 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123b5d"><link rel="manifest" href="manifest.json?v=4127prod1"><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png"><title>岩﨑電気工事｜工事写真DX V3.10.127</title><style>*{box-sizing:border-box}body{margin:0;background:#f3f5f7;color:#18232c;font-family:Arial,'Noto Sans JP',sans-serif}header{background:#123b5d;color:#fff;padding:16px;position:sticky;top:0;z-index:5}main{max-width:760px;margin:auto;padding:14px 14px 90px}.card{background:#fff;border-radius:14px;padding:16px;margin-bottom:12px;box-shadow:0 1px 5px #0001}h2{font-size:17px;margin:0 0 12px}.muted,.small{font-size:13px;color:#68757d}button{border:0;border-radius:10px;padding:12px 14px;font-size:15px;font-weight:bold;background:#123b5d;color:#fff}button.secondary{background:#dce9f4;color:#123b5d;border:2px solid #779ab5}button:active,button.pressed{background:#1679ba!important;color:#fff!important;transform:scale(.97);box-shadow:inset 0 2px 5px #0004}button:disabled{opacity:.52;cursor:wait}button{touch-action:manipulation;transition:background-color .08s,transform .08s} .orderBtns button{min-width:40px;min-height:42px}
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123b5d"><link rel="manifest" href="manifest.json?v=4128prod1"><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png"><title>岩﨑電気工事｜工事写真DX V3.10.128</title><style>*{box-sizing:border-box}body{margin:0;background:#f3f5f7;color:#18232c;font-family:Arial,'Noto Sans JP',sans-serif}header{background:#123b5d;color:#fff;padding:16px;position:sticky;top:0;z-index:5}main{max-width:760px;margin:auto;padding:14px 14px 90px}.card{background:#fff;border-radius:14px;padding:16px;margin-bottom:12px;box-shadow:0 1px 5px #0001}h2{font-size:17px;margin:0 0 12px}.muted,.small{font-size:13px;color:#68757d}button{border:0;border-radius:10px;padding:12px 14px;font-size:15px;font-weight:bold;background:#123b5d;color:#fff}button.secondary{background:#dce9f4;color:#123b5d;border:2px solid #779ab5}button:active,button.pressed{background:#1679ba!important;color:#fff!important;transform:scale(.97);box-shadow:inset 0 2px 5px #0004}button:disabled{opacity:.52;cursor:wait}button{touch-action:manipulation;transition:background-color .08s,transform .08s} .orderBtns button{min-width:40px;min-height:42px}
 .orderBtns .photoActionBtn{min-width:64px;min-height:46px;position:relative;border:2px solid transparent;transition:transform .1s,background-color .1s,box-shadow .1s}
 .orderBtns .photoActionBtn:focus-visible{outline:3px solid #e6aa1e;outline-offset:2px}
 .orderBtns .photoActionBtn:active,.orderBtns .photoActionBtn.photoActionPending{transform:scale(.94);color:#fff!important;box-shadow:0 0 0 3px #ffce5c,inset 0 3px 6px #0005}
@@ -303,7 +303,7 @@ body:has(#repeatCaptureButton:not(.hidden)) #job{padding-bottom:172px}
 #zipMeter strong{font-size:22px;color:#9bf5da}#zipMeter time{float:right;margin-top:5px}
 #zipMeter progress{display:block;width:100%;height:12px;accent-color:#28cda2;margin:4px 0}
 </style></head><body>
-<header><b>岩﨑電気工事｜工事写真DX V3.10.127</b><br><small>現場・場所・作業・施工段階を写真に自動紐付け</small></header><main>
+<header><b>岩﨑電気工事｜工事写真DX V3.10.128</b><br><small>現場・場所・作業・施工段階を写真に自動紐付け</small></header><main>
 <section id="home" class="smartHome">
 <div class="smartHero"><div class="smartHeroEyebrow">CONSTRUCTION PHOTO MANAGEMENT</div><h1>工事写真DX</h1><p>新しい現場を登録するか、一覧から選んでください。</p><div class="smartHeroActions"><button type="button" class="smartPrimaryAction" onclick="show('new')">＋ 新しい現場を登録</button></div></div>
 <div class="smartHomeStats"><div class="smartStatCard"><span>登録現場</span><strong id="homeJobCount">—</strong><small>件</small></div><div class="smartStatCard"><span>本日の撮影</span><div id="today" aria-live="polite">集計中…</div></div></div>
@@ -1497,7 +1497,12 @@ function changeEditPhotoLocation(){
   epRegisteredLocationHint.textContent='個別入力モード：新しい場所の内容で保存すると、②の場所ツリーにも登録し、この写真を紐付けます。同じ登録場所があれば再利用します。';
  }
 }
-async function editPhoto(id){const p=await getSinglePhotoById(id);if(!p||!job||p.jobId!==job.id)return;editPhotoId.value=id;let pv=effectiveLocation(p);epBuilding.value=pv.building;epFloor.value=pv.floor;epRoom.value=pv.room;epPlace.value=pv.place;
+let photoEditSnapshot=null;
+function photoMetadataSnapshot(p){
+ return JSON.stringify({...p,data:null},(_,v)=>v&&typeof v==='object'&&!Array.isArray(v)?Object.fromEntries(Object.keys(v).sort().map(k=>[k,v[k]])):v);
+}
+function locationSnapshot(l){return JSON.stringify(['building','floor','room','place'].map(k=>l[k]||''))}
+async function editPhoto(id){const p=await getSinglePhotoById(id);if(!p||!job||p.jobId!==job.id)return;photoEditSnapshot={photo:p,locations:new Map((job.locations||[]).map(l=>[String(l.id),locationSnapshot(l)]))};editPhotoId.value=id;let pv=effectiveLocation(p);epBuilding.value=pv.building;epFloor.value=pv.floor;epRoom.value=pv.room;epPlace.value=pv.place;
  const locSelect=document.getElementById('epRegisteredLocation');
  const linked=(job.locations||[]).some(l=>l.id===p.locationId);
  const locOptions=(job.locations||[]).map(l=>'<option value="'+e(String(l.id))+'">'+e(locationText(l))+'</option>').join('');
@@ -1505,11 +1510,11 @@ async function editPhoto(id){const p=await getSinglePhotoById(id);if(!p||!job||p
  locSelect.value=linked?String(p.locationId):EDIT_LOCATION_MANUAL;
  changeEditPhotoLocation();let opts=[...new Set([...(job.tasks||DEFAULT),p.task].filter(Boolean))];epTask.innerHTML=opts.map(t=>`<option value="${e(t)}" ${t===p.task?'selected':''}>${e(t)}</option>`).join('');epPhase.value=p.phase||'施工前';epComment.value=p.comment||'';editBlackboardMode.value=p.boardMode||job?.photoMode||'standard';setJSPhotoFields('edit',p);epBoardPos.value=p.boardPos||'left';epBoardSize.value=p.boardSize==='one-ninth'?'one-ninth':(p.boardSize==='medium'?'medium':'small');setBoardChecks('ep',p.boardFields);toggleEditPhase();document.getElementById('editStandardWork').classList.toggle('hidden',boardMode('edit')===JS_PHOTO_MODE);document.getElementById('editBoardFields').classList.toggle('hidden',boardMode('edit')===JS_PHOTO_MODE);epTask.onchange=toggleEditPhase;show('photoEdit');window.scrollTo({top:0,behavior:'instant'})}
 function toggleEditPhase(){epPhaseWrap.classList.toggle('hidden',NO_PHASE.includes(epTask.value))}
-function cancelPhotoEdit(){if(job)openJob(job.id);else home()}
+function cancelPhotoEdit(){photoEditSnapshot=null;if(job)openJob(job.id);else home()}
 // Save edited photo and its registered location in one transaction.
 // Manual entry reuses an identical registered location or creates one; never
 // changes another photo or an existing registered location.
-function savePhotoWithRegisteredLocation(editedPhoto,selectedLocationId,requestedFields){
+function savePhotoWithRegisteredLocation(editedPhoto,selectedLocationId,requestedFields,snapshot){
  return new Promise((resolve,reject)=>{
   const tx=db.transaction(['jobs','photos'],'readwrite');
   const jobs=tx.objectStore('jobs'),photos=tx.objectStore('photos');
@@ -1522,10 +1527,17 @@ function savePhotoWithRegisteredLocation(editedPhoto,selectedLocationId,requeste
    if(!currentJob||!currentPhoto||currentPhoto.jobId!==editedPhoto.jobId){
     failure=new Error('現場または写真が見つかりません。画面を開き直してください。');tx.abort();return;
    }
+   const base=snapshot?.photo;
+   if(!base||currentPhoto.data!==base.data||photoMetadataSnapshot(currentPhoto)!==photoMetadataSnapshot(base)){
+    failure=new Error('編集中に写真が更新されました。入力を控えてから写真を開き直してください。');tx.abort();return;
+   }
    const entries=currentJob.locations||[];
    let target=null;
    if(selectedLocationId!==EDIT_LOCATION_MANUAL){
     target=entries.find(l=>String(l.id)===selectedLocationId);
+    if(target&&locationSnapshot(target)!==snapshot.locations.get(selectedLocationId)){
+     failure=new Error('編集中に登録場所が変更されました。入力を控えてから写真を開き直してください。');tx.abort();return;
+    }
     if(!target){failure=new Error('選択した登録場所がありません。画面を開き直してください。');tx.abort();return}
    }else{
     const fields=['building','floor','room','place'];
@@ -1552,7 +1564,7 @@ function savePhotoWithRegisteredLocation(editedPhoto,selectedLocationId,requeste
  });
 }
 async function savePhotoEdit(){
- const id=Number(editPhotoId.value),original=await getSinglePhotoById(id);
+ const snapshot=photoEditSnapshot,id=Number(editPhotoId.value),original=snapshot?.photo; if(original?.id!==id)return;
  if(!original||!job||original.jobId!==job.id)return;
  if(!validateJSPhotoFields('edit'))return;
  const fields={building:epBuilding.value.trim(),floor:epFloor.value.trim(),room:epRoom.value.trim(),place:epPlace.value.trim()};
@@ -1573,7 +1585,8 @@ async function savePhotoEdit(){
 
  p.boardPos=epBoardPos.value;p.boardSize=epBoardSize.value;p.boardFields=getBoardChecks('ep');
  try{
-  const result=await savePhotoWithRegisteredLocation(p,selectedLocationId,fields);
+  const result=await savePhotoWithRegisteredLocation(p,selectedLocationId,fields,snapshot);
+  if(photoEditSnapshot===snapshot)photoEditSnapshot=null;
   alert(result.created?'写真情報を更新し、新しい場所「'+result.locationName+'」をツリーに登録しました。':'写真情報を更新しました。');
   await openJob(job.id);
   ledgerOrderCard.scrollIntoView({behavior:'smooth'});
@@ -2611,7 +2624,7 @@ async function deleteJob(id){
   alert('現場の削除に失敗しました。データの状態を確認してください。\n'+(err?.message||String(err)));
  }finally{deleteJobBusy=false;buttons.forEach(b=>b.disabled=false)}
 }
-async function clearData(){if(!confirm('全データを削除しますか？'))return;let tx=db.transaction(['jobs','photos'],'readwrite');tx.objectStore('jobs').clear();tx.objectStore('photos').clear();tx.oncomplete=home}document.addEventListener('DOMContentLoaded',()=>{if(document.getElementById('jcontractor'))jcontractor.value=localStorage.getItem('lastContractor')||'';});if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js?v=4127prod1',{updateViaCache:'none'});
+async function clearData(){if(!confirm('全データを削除しますか？'))return;let tx=db.transaction(['jobs','photos'],'readwrite');tx.objectStore('jobs').clear();tx.objectStore('photos').clear();tx.oncomplete=home}document.addEventListener('DOMContentLoaded',()=>{if(document.getElementById('jcontractor'))jcontractor.value=localStorage.getItem('lastContractor')||'';});if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js?v=4128prod1',{updateViaCache:'none'});
 // Read-only photo preview; transforms affect the displayed image, never the stored record.
 let photoPreviewRequest=0,photoPreviewState=null,photoPreviewIds=[],photoPreviewIndex=-1;
 let photoPreviewMode='original',photoPreviewCurrent=null,photoPreviewRenderRequest=0;
